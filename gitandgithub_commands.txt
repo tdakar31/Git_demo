@@ -14,4 +14,8 @@ git pull origin main
 git status
 git add .
 git coomit -m "Github command"
+git push (for master branch )
 git push -u origin main 
+
+to create new branch 
+git checkout -b "branch name "
